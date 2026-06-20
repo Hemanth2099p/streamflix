@@ -1,1 +1,2 @@
 "Subscription Management" 
+"Critical payment bug fixed" 
